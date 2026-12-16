@@ -37,7 +37,7 @@ graph TD
 
     subgraph API_Gateway [2. API Gateway & Security]
         B -->|Bearer Token & CORS| C[Flask REST API Gateway<br/>Port 5000 / Cloud Run]
-        C --> D{JWT Auth Guard}
+        C --> D{JWT Auth Guard}   
     end
 
     subgraph Compute_Layer [3. Serverless / Compute Microservices]
