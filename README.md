@@ -16,7 +16,7 @@
 ## 📌 Executive Summary   
   
 Most individuals struggle to sustain hobbies and skill development due to a lack of **structured tracking**, **visual progress analytics**, and **social accountability**. **SkillCloud** is a cloud-native platform that solves this retention challenge by combining:
-
+   
 1. **Deliberate Practice Logging**: Interactive stopwatch timer and manual session logger.
 2. **Habit Gamification**: Dynamic streak calculation algorithm and automated milestone achievement detection.
 3. **Cloud Analytics Engine**: Real-time telemetry computing practice distribution, velocity, and gamified badge unlocking.
