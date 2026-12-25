@@ -10,7 +10,7 @@
 > **Course**: Cloud Computing (B.Tech / Diploma / MCA Final Year Project)  
 > **Topic**: Online Hobby & Skills Tracker with Community Sharing on Cloud  
 > **Deployment Model**: Multi-Tier Hybrid Cloud (Free-Tier Production Ready)
-   
+      
 ---
 
 ## 📌 Executive Summary   
